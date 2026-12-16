@@ -1,0 +1,40 @@
+{
+  "prompts": [
+    {
+      "category": "Long Distance",
+      "label": "Open when you miss me",
+      "promptHint": "Name one ordinary routine moment you shared—making coffee, waiting at a crosswalk, or sharing headphones—and mention when you'll see each other next.",
+      "starter": "Close your eyes and picture the last time we laughed over nothing at all. Every single day apart is one day closer to being in the same zip code again."
+    },
+    {
+      "category": "Comfort",
+      "label": "Open when you can't sleep",
+      "promptHint": "Keep sentences slow and calm. Skip advice and remind them nothing needs to be fixed at 2 a.m.",
+      "starter": "Nothing you're overthinking tonight needs an answer before morning. Take one slow breath—I'm always right in your corner, even from miles away."
+    },
+    {
+      "category": "Support",
+      "label": "Open after a brutal day",
+      "promptHint": "Point out one strength you've watched them carry effortlessly even when they felt exhausted.",
+      "starter": "Today didn't play fair, and you don't have to act strong for me tonight. Vent, rest, or mute the whole world—dinner or coffee is on me next chance we get."
+    },
+    {
+      "category": "Celebration",
+      "label": "Open when something good happens",
+      "promptHint": "Celebrate their effort behind the win, not only the outcome.",
+      "starter": "If you're opening this envelope, you just pulled it off—and zero part of me is surprised. Now tell me every single detail!"
+    },
+    {
+      "category": "Playful",
+      "label": "Open when you need a quick smile",
+      "promptHint": "Drop an inside joke only the two of you ever bring up.",
+      "starter": "Reminder that no matter how chaotic this week feels, we still survived our worst navigation detour together and somehow made it home laughing."
+    },
+    {
+      "category": "Relationship",
+      "label": "Open when we had a tough disagreement",
+      "promptHint": "Write this while everything is calm so your reassurance holds steady on hard days.",
+      "starter": "We don't have to agree instantaneously to remember we're on the same team. Take a beat, breathe, and know I still care deeply about us."
+    }
+  ]
+}
